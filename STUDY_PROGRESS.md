@@ -1,15 +1,15 @@
 # 双项目 30 天学习进度看板（2026-12-08 – 2027-01-08）
 
-> **跨设备无缝接续说明**：本文件 + `AGENTS.md` + `STUDY_PLAN.md` + `notes/` 构成完整可迁移学习资产。换电脑或在 Orca 开启任意新会话（Antigravity / OpenCode Go / Codex）时，只需说：**「读取 `STUDY_PROGRESS.md`，继续当前进度」**。
+> **跨设备无缝接续说明**：本文件 + `AGENTS.md` + `STUDY_PLAN.md` + `RESUME_TARGETS.md` + `HANDOFF.md` + `notes/` 构成完整可迁移学习资产。换电脑或在 Orca 开启任意新会话（Antigravity / OpenCode Go / Codex）时，只需说：**「读取 `HANDOFF.md` 和 `STUDY_PROGRESS.md`，继续当前进度」**。
 
 ---
 
-## 一、双项目 8 条核心链路进度（免本地跑测 · 定点源码精读 + 追问验收）
+## 一、双项目 8 条核心链路进度（免本地跑测 · 按 `RESUME_TARGETS.md` 10 条靶子反向精读）
 
 ### 第一阶段：EchoFrame Java 高并发后端（4 条核心链路 · 第 1–2 周）
 
-#### 链路 1：全局架构、17 张核心表与认证/互动主干（Day 1–2）
-- **状态**：`[ ] 未开始`
+#### 链路 1（对应简历靶子 EF-5）：全局架构、17 张核心表与认证/互动主干（Day 1–2）
+- **状态**：`[~] 已精讲，待亲眼读核心源码 + 追问验收`
 - **必看源码**：`TianmuApplication.java`、`deploy/site/business-schema.sql`、`SessionAuthentication.java`、`JWTInterceptor.java`、`VideoServiceImpl.java`（布隆过滤器 + 热点缓存 + 三连防重）
 - **绑定八股**：HashMap/ConcurrentHashMap、线程池参数与拒绝策略、Spring IOC/AOP 与事务失效
 - **验收与盲区记录**：
