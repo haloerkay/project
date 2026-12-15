@@ -1,6 +1,6 @@
 # 学习进度看板
 
-目标投递日 2027-01-08 · [日程](STUDY_PLAN.md) · [验收等级](AGENTS.md) · [简历候选](RESUME_TARGETS.md) · [EchoFrame手册](notes/echoframe-guide.md) · [换机](HANDOFF.md)
+目标投递日 2027-01-08 · [日程](STUDY_PLAN.md) · [验收等级](AGENTS.md) · [简历候选](RESUME_TARGETS.md) · [EchoFrame全书](notes/echoframe-book/README.md) · [换机](HANDOFF.md)
 
 ## 当前任务
 
